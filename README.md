@@ -1,5 +1,5 @@
 # Hi, I'm LORN David 👋
-### Full Stack Developer & UI/UX Advocate based in Cambodia 🇰🇭
+### AI Developer
 
 ---
 
