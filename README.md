@@ -1,4 +1,4 @@
-# Hi, I'm LORN David 👋
+# Hi, I'm LORN David
 ### AI Developer
 
 ---
