@@ -20,5 +20,5 @@
 ---
 
 <p align="center">
-  <i>"Start small, stay consistent, and build something amazing."</i>
+  <i>"Start small, stay consistent"</i>
 </p>
